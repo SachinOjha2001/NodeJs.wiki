@@ -13,7 +13,11 @@ Welcome to the NodeJs wiki!
 
 
 <h5>How to Install Figlet</h5>
-<img width="941" height="499" alt="image" src="https://github.com/user-attachments/assets/e4fa4a16-8014-40c9-884d-41bf01cceba8" />
+<img width="941" height="499" alt="image" src="https://github.com/user-attachments/assets/e4fa4a16-8014-40c9-884d-41bf01cceba8" /> 
+
+<h6>Example of Figlet</h6>
+<img width="1364" height="832" alt="image" src="https://github.com/user-attachments/assets/ce2f8c72-dcaf-46c4-9cb4-dfe5849e0720" />
+
 
 
 

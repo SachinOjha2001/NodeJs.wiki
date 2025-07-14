@@ -8,4 +8,9 @@ Welcome to the NodeJs wiki!
 <h3>Create One File.<h3>
 <img width="942" height="633" alt="image" src="https://github.com/user-attachments/assets/bae6abf6-8f3e-4227-bc1a-59e4dd47c6aa" />
 
+<h4>Node Script.js is Command to run The file </h4>
+<img width="1159" height="803" alt="image" src="https://github.com/user-attachments/assets/704163b3-95eb-43db-9bc7-f94e23daeb74" />
+
+
+
 

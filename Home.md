@@ -12,5 +12,10 @@ Welcome to the NodeJs wiki!
 <img width="1159" height="803" alt="image" src="https://github.com/user-attachments/assets/704163b3-95eb-43db-9bc7-f94e23daeb74" />
 
 
+<h5>How to Install Figlet</h5>
+<img width="941" height="499" alt="image" src="https://github.com/user-attachments/assets/e4fa4a16-8014-40c9-884d-41bf01cceba8" />
+
+
+
 
 
